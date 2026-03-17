@@ -1,29 +1,3 @@
-# Projet Blockchain
-
-Voici une description des différents fichiers et dossiers de notre projet blockchain.
-
-## Fichiers
-
-- [Threat model](threat_model.md)
-- [Vidéo de démonstration](https://youtu.be/Vhnsc6JkcdA) ([fichier contenant le lien](link_video_ytb.txt))
-- [Whitepaper](whitepaper.pdf)
-- [Fichier détaillant nos recherches et notre manière de travailler](workflow/README.md)
-
-## Dossiers
-
-1. [Fichier détaillant l'aborescence de l'EC2 contenant le noeud `anvil` (*backend*)](./EC2_back/arborescence.md)
-
-2. [Fichier détaillant l'aborescence de l'EC2 contenant le *frontend*](./EC2_front/arborescence.md)
-
-
-
-
-
-
-
-
-
-
 # Systeme de Vote Etudiant Decentralise (DApp)
 
 Projet de systeme de vote securise reposant sur la blockchain Ethereum, incluant la gestion d'une liste blanche (Whitelist) et l'emission de NFTs dynamiques 100% On-Chain.
