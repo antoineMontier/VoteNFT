@@ -30,6 +30,8 @@ L'infrastructure est divisee en deux environnements isoles sur AWS :
 1.  [Backend (Blockchain)](./EC2_back/arborescence.md) : Details de l'arborescence de l'instance hebergeant le noeud Anvil et les scripts de deploiement Foundry.
 2.  [Frontend (Serveur Web)](./EC2_front/arborescence.md) : Details de l'instance hebergeant le serveur Python (HTTPS) et les fichiers statiques.
 
+![schema d'architecture](image.png)
+
 -----
 
 ## Caracteristiques de Securite
