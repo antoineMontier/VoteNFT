@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Projet Alpha",
+        "description": "Une blockchain pour la traçabilité du cidre."
+    },
+    {
+        "id": 2,
+        "name": "Projet Beta",
+        "description": "Système de vote municipal sécurisé."
+    },
+    {
+        "id": 3,
+        "name": "Projet Gamma",
+        "description": "Identité décentralisée pour les étudiants."
+    }
+]
